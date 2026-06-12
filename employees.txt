@@ -1,0 +1,8 @@
+student,mark
+NIrmal,85
+sachin,75
+sahil,54
+Om,92
+Nikhil,54
+NIrmal,85
+sachin,75
